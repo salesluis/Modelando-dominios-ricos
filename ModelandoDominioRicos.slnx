@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ModelandoDominioRicos.Domain/ModelandoDominioRicos.Domain.csproj" />
+  <Project Path="ModelandoDominioRicos.Tests/ModelandoDominioRicos.Tests.csproj" />
+</Solution>
